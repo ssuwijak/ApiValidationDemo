@@ -1,0 +1,6 @@
+@WithoutValidation_HostAddress = http://localhost:5126
+
+GET {{WithoutValidation_HostAddress}}/scalar/
+Accept: application/json
+
+###
